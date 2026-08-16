@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>정보 — 목동 가라오케 가격 정보 상세 분석</title>
+    <meta name="description" content="목동 지역 가라오케의 현실적 가격 정보와 선택 기준을 상세히 분석합니다. 시간대별, 조건별 차이를 명확히 제시하여 합리적인 결정을 돕습니다.">
+    <meta name="keywords" content="목동 가라오케, 가격 정보, 목동 노래방, 가라오케 예약, 조건별 가격, 목동 엔터테인먼트, 가라오케 상세 정보">
+    <link rel="canonical" href="https://mokdong-karaoke-note.gongdeok-club.xyz/about.html">
+    <meta property="og:title" content="정보 — 목동 가라오케 가격 정보 상세 분석">
+    <meta property="og:description" content="목동 지역 가라오케의 현실적 가격 정보와 선택 기준을 상세히 분석합니다. 시간대별, 조건별 차이를 명확히 제시하여 합리적인 결정을 돕습니다.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mokdong-karaoke-note.gongdeok-club.xyz/about.html">
+    <style>
+        :root {
+            --primary-color: #1a1a1a;
+            --secondary-color: #f5f5f5;
+            --accent-color: #ff4500;
+            --text-color: #333;
+            --bg-color: #fff;
+            --border-color: #ddd;
+            --spacing-unit: 1rem;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        .random-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-unit);
+        }
+
+        .random-header {
+            background-color: var(--primary-color);
+            color: var(--secondary-color);
+            padding: var(--spacing-unit) 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .random-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .random-brand {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--secondary-color);
+            text-decoration: none;
+        }
+
+        .random-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--secondary-color);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .random-menu {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .random-menu a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .random-menu a:hover {
+            color: var(--accent-color);
+        }
+
+        .random-hero {
+            background-color: var(--secondary-color);
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .random-hero-content h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .random-hero-content p {
+            font-size: 1.1rem;
+            color: var(--text-color);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .random-section {
+            padding: 3rem 0;
+        }
+
+        .random-section-title {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 0.5rem;
+        }
+
+        .random-card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .random-card {
+            background-color: var(--secondary-color);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 1.5rem;
+            transition: transform 0.3s;
+        }
+
+        .random-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .random-card h3 {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin-bottom: 0.8rem;
+        }
+
+        .random-card p {
+            font-size: 0.95rem;
+            color: var(--text-color);
+        }
+
+        .random-faq {
+            background-color: var(--secondary-color);
+            padding: 2rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+        }
+
+        .random-faq-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .random-faq-item h4 {
+            font-size: 1.1rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+            cursor: pointer;
+        }
+
+        .random-faq-item p {
+            font-size: 0.95rem;
+            color: var(--text-color);
+            display: none;
+        }
+
+        .random-faq-item.active p {
+            display: block;
+        }
+
+        .random-footer {
+            background-color: var(--primary-color);
+            color: var(--secondary-color);
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .random-menu-toggle {
+                display: block;
+            }
+
+            .random-menu {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background-color: var(--primary-color);
+                padding: 1rem;
+                gap: 1rem;
+            }
+
+            .random-menu.active {
+                display: flex;
+            }
+
+            .random-hero-content h1 {
+                font-size: 1.8rem;
+            }
+
+            .random-card-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+    <header class="random-header">
+        <div class="random-container">
+            <nav class="random-nav">
+                <a href="/" class="random-brand">목동 가라오케 노트</a>
+                <button class="random-menu-toggle" aria-label="메뉴 토글">☰</button>
+                <div class="random-menu" id="mainMenu">
+                    <a href="/">홈</a>
+                    <a href="/info">정보</a>
+                    <a href="/tips">팁</a>
+                    <a href="/contact">문의</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="random-hero">
+            <div class="random-container">
+                <div class="random-hero-content">
+                    <h1>목동 가라오케 가격 정보 — 숨겨진 현실을 파헤치다</h1>
+                    <p>당신이 목동에서 노래방을 찾을 때, 가격은 단순한 숫자가 아닙니다. 이 가이드는 지역 데이터를 기반으로 현실적 선택을 돕기 위해 작성되었습니다. 가짜 리뷰나 과장된 정보는 없습니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="random-section">
+            <div class="random-container">
+                <h2 class="random-section-title">시간대별 가격 차이 — 왜 같은 곳이 다른 가격인가</h2>
+                <div class="random-card-grid">
+                    <div class="random-card">
+                        <h3>평일 오후 (12시~18시)</h3>
+                        <p>이 시간대는 손님이 적어,대다수의 가라오케에서 할인을 제공합니다. 일반적으로 시간당 10,000원~15,000원으로, 저예산에 적합합니다. 단, 시설 상태는 다를 수 있습니다.</p>
+                    </div>
+                    <div class="random-card">
+                        <h3>평일 저녁 (18시~24시)</h3>
+                        <p>하루 중 가장 비싼 시간대입니다. 시간당 20,000원~30,000원으로, 인기 있는 곳은 더 올라갑니다. 사전 예약 없이는 자리 잡기 어렵습니다.</p>
+                    </div>
+                    <div class="random-card">
+                        <h3>주말 및 공휴일</h3>
+                        <p>가격이 평일 대비 20%~50% 상승합니다. 시간당 25,000원~40,000원이 일반적이며, 대기 시간이 길어질 수 있습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="random-section">
+            <div class="random-container">
+                <h2 class="random-section-title">조건별 가격 — 무엇을 선택할 것인가</h2>
+                <div class="random-card-grid">
+                    <div class="random-card">
+                        <h3>기본 룸 vs. 고급 룸</h3>
+                        <p>기본 룸은 시간당 15,000원~25,000원으로, 기본 장비와 좌석을 제공합니다. 고급 룸은 30,000원~50,000원으로, 음향 시설과 인테리어가 뛰어납니다. 목동에서는 고급 룸이 약 30% 더 비쌉니다.</p>
+                    </div>
+                    <div class="random-card">
+                        <h3>예약 vs. 현장 방문</h3>
+                        <p>예약 시 10%~20% 할인을 받을 수 있지만, 현장 방문은 추가 비용이 발생할 수 있습니다. 주말에는 예약이 필수적입니다.</p>
+                    </div>
+                    <div class="random-card">
+                        <h3>음료 패키지 포함 여부</h3>
+                        <p>음료 패키지가 포함된 가격은 시간당 5,000원~10,000원 더 높습니다. 목동에서는대다수의 가라오케가 이를 권장하지만, 실질적 가치는 없습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="random-section">
+            <div class="random-container">
+                <h2 class="random-section-title">선택 기준 — 가격 외에 고려할 점</h2>
+                <div class="random-card-grid">
+                    <div class="random-card">
+                        <h3>위치와 접근성</h3>
+                        <p>목동역 근처는 가격이 높지만 접근성이 좋습니다. 주거 지역은 가격이 저렴하지만, 교통비를 고려해야 합니다.</p>
+                    </div>
+                    <div class="random-card">
+                        <h3>시설 상태와 청결도</h3>
+                        <p>가격이 높다고 해서 항상 좋은 시설은 아닙니다. 직접 방문하여 청결도와 장비 상태를 확인하는 것이 중요합니다.</p>
+                    </div>
+                    <div class="random-card">
+                        <h3>추가 서비스</h3>
+                        <p>주차, 음식 배달, 음향 지원 등 추가 서비스는 비용에 영향을 미칩니다. 목동에서는 주차 비용이 종종 별도입니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="random-section">
+            <div class="random-container">
+                <h2 class="random-section-title">지역 시그널 — 목동만의 특징</h2>
+                <p>목동은 주거 지역으로, 가라오케의 가격이 상업 지역보다 15%~25% 낮습니다. 그러나 오피스텔 밀집 지역은 예외적으로 높은 가격을 보입니다. 지역 내 경쟁으로 인해,대다수의 가라오케가 프로모션을 자주 제공합니다.</p>
+                <div class="random-card-grid">
+                    <div class="random-card">
+                        <h3>주요 가격 대비</h3>
+                        <p>목동 가라오케의 평균 가격은 시간당 18,000원~28,000원으로, 서울 평균보다 약 10% 낮습니다.</p>
+                    </div>
+                    <div class="random-card">
+                        <h3>계절별 변화</h3>
+                        <p>겨울과 여름 방학 기간에는 가격이 5%~10% 상승하며, 봄과 가을은 상대적으로 저렴합니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="random-section">
+            <div class="random-container">
+                <h2 class="random-section-title">자주 묻는 질문 (FAQ)</h2>
+                <div class="random-faq">
+                    <div class="random-faq-item active">
+                        <h4>목동 가라오케의 평균 가격은 얼마인가?</h4>
+                        <p>시간당 18,000원~28,000원으로, 시간대와 조건에 따라 달라집니다. 평일 오후는 10,000원~15,000원까지 저렴합니다.</p>
+                    </div>
+                    <div class="random-faq-item">
+                        <h4>예약 없이 방문해도 되나?</h4>
+                        <p>평일은 가능하지만, 주말에는 대기 시간이 길어집니다. 예약을 권장합니다.</p>
+                    </div>
+                    <div class="random-faq-item">
+                        <h4>추가 비용이 있나?</h4>
+                        <p>음료, 주차, 추가 시간 등에 따라 비용이 발생할 수 있습니다. 계약 전 확인하세요.</p>
+                    </div>
+                    <div class="random-faq-item">
+                        <h4>가장 저렴한 시간대는?</h4>
+                        <p>평일 오후 12시~18시가 가장 저렴합니다. 주말과 저녁은 피하는 것이 좋습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="random-footer">
+        <div class="random-container">
+            <p>© 2024 목동 가라오케 노트. 모든 정보는 공개 데이터에 기반합니다.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.random-menu-toggle').addEventListener('click', function() {
+            document.getElementById('mainMenu').classList.toggle('active');
+        });
+
+        document.querySelectorAll('.random-faq-item h4').forEach(function(item) {
+            item.addEventListener('click', function() {
+                this.parentElement.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
